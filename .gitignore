@@ -1,0 +1,55 @@
+# ===============================================
+# GIT IGNORE FILE for React / Node.js Projects 🚀
+# ===============================================
+
+### 1. Dependencies and Modules ###
+# Node dependency folder (MUST BE IGNORED)
+**/*/node_modules
+
+# Package manager lock files
+**/*/package-lock.json
+**/*/yarn.lock
+**/*/pnpm-lock.yaml
+
+### 2. Build Artifacts and Output ###
+# Production build folders
+**/*/build
+**/*/dist
+**/*/out
+**/*/es
+**/*/lib
+
+# Compiled files and source maps
+**/*.js.map
+**/*.d.ts
+
+### 3. Environment/Secrets ###
+# Store API keys, credentials, and secrets here. 
+# NEVER commit these files!
+**/.env
+**/.env.local
+**/.env.*.local
+**/.firebaserc # Firebase local configuration
+**/.runtimeconfig.json
+
+### 4. Logs, Cache, and Debugging ###
+# Runtime log files
+npm-debug.log*
+yarn-error.log*
+.log
+
+# Caching and internal tool directories
+.cache
+.eslintcache
+.parcel-cache
+.nyc_output
+
+### 5. Operating System and Editor Files ###
+# macOS/OSX
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# VS Code specific files (ignore workspace state)
+.vscode/
